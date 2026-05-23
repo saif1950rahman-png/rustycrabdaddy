@@ -1,0 +1,28 @@
+# render.yaml — Render.com deployment config
+# https://render.com/docs/blueprint-spec
+
+services:
+  - type: web
+    name: rusty-crab-daddy-api
+    env: node
+    rootDir: backend
+    buildCommand: npm install
+    startCommand: npm start
+    healthCheckPath: /health
+    envVars:
+      - key: NODE_ENV
+        value: production
+      - key: PORT
+        value: 3000
+      - key: FIREBASE_SERVICE_ACCOUNT
+        sync: false   # Set this manually in Render dashboard
+      - key: FIREBASE_STORAGE_BUCKET
+        sync: false
+      - key: STRIPE_SECRET_KEY
+        sync: false
+      - key: STRIPE_WEBHOOK_SECRET
+        sync: false
+      - key: FRONTEND_URL
+        sync: false
+      - key: ALLOWED_ORIGINS
+        sync: false

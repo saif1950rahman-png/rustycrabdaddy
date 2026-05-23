@@ -1,0 +1,31 @@
+# Dependencies
+node_modules/
+*/node_modules/
+
+# Environment
+.env
+*.env
+backend/.env
+
+# Firebase service account (NEVER commit this)
+firebase/serviceAccountKey.json
+*serviceAccountKey*
+
+# Build outputs
+dist/
+build/
+.vercel/
+.firebase/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+npm-debug.log*
+
+# IDE
+.vscode/
+.idea/
+*.swp
